@@ -1,0 +1,8 @@
+package-as: FlipForge
+
+ignore:
+  - .gitignore
+  - .github
+  - autoprospect_clicker.py
+  - AutoProspect.command
+  - "*.md"

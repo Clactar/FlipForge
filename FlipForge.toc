@@ -1,0 +1,14 @@
+## Interface: 20504
+## Title: FlipForge
+## Version: 1.0.0
+## Author: Nico
+## Notes: AH scanner for Adamantite prospecting ROI and Planar Essence flipping
+## X-Category: Auction/Economy
+## X-Curse-Project-ID: REPLACE_ME
+## SavedVariables: FlipForgeDB
+## OptionalDeps: Auctionator, ProspectingROI, EssenceFlip
+
+Data.lua
+Scanner.lua
+UI.lua
+Core.lua
