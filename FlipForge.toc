@@ -4,7 +4,7 @@
 ## Author: Nico
 ## Notes: AH scanner for Adamantite prospecting ROI and Planar Essence flipping
 ## X-Category: Auction/Economy
-## X-Curse-Project-ID: REPLACE_ME
+## X-Curse-Project-ID: 1475748
 ## SavedVariables: FlipForgeDB
 ## OptionalDeps: Auctionator, ProspectingROI, EssenceFlip
 
